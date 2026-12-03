@@ -1,4 +1,4 @@
-# Página web para el reporte de problemas urbanos – Mérida, Yucatán
+
 
 ## Descripción general de la solución
 
