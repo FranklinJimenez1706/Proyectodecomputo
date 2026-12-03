@@ -77,19 +77,6 @@ Ya con el problema identificado, se envía el reporte a los canales oficiales co
 | RF-09 | **Actualización del estatus:** El sistema permitirá a la dependencia de gobierno actualizar el estatus de los reportes que le fueron asignados. | El cambio de estatus se refleja de inmediato en la sección “Mis reportes” del ciudadano. |
 
 ---
-## Descripción general de la solución
-
-La solución propuesta consiste en el desarrollo de una página web para el reporte de problemas urbanos, diseñada para facilitar la comunicación entre los ciudadanos y las dependencias gubernamentales encargadas del mantenimiento y atención de la infraestructura pública.
-
-La plataforma permitirá a los ciudadanos reportar incidencias de manera sencilla a través de Internet, proporcionando información relevante como la ubicación del problema, fotografías y una descripción detallada. Además, permitirá consultar el estado de los reportes realizados para dar seguimiento a su atención.
-
-## Problema que resuelve
-
-Actualmente, muchos problemas urbanos como baches, alumbramiento público dañado, cortes de agua o luz no son reportados oportunamente o no existe un mecanismo eficiente para que los ciudadanos conozcan el seguimiento de sus solicitudes.
-
-La página web busca resolver esta situación proporcionando un medio digital centralizado donde los ciudadanos puedan registrar incidencias y las autoridades puedan administrar y actualizar la información relacionada con su atención.
-
-De esta manera, se promueve una comunicación más eficiente entre la ciudadanía y las instituciones responsables, mejorando el control y seguimiento de los reportes.
 
 ## Requerimientos no funcionales
 
@@ -117,89 +104,7 @@ De esta manera, se promueve una comunicación más eficiente entre la ciudadaní
 
 **Límite de la solución:** El sistema se encarga de reportar y notificar a la autoridad, pero no gestiona ni garantiza la reparación del problema, ya que esta depende de la dependencia de gobierno responsable.
 
-## Módulos principales del sistema
 
-La página web estará organizada en tres módulos principales:
-
-### 1. Módulo de Gestión de Usuarios
-
-Este módulo permitirá administrar el acceso de los usuarios a la plataforma.
-
-Sus funciones principales serán:
-
-- Registro de nuevos usuarios.
-- Inicio de sesión.
-- Verificación de credenciales.
-- Administración de datos del usuario.
-
-### 2. Módulo de Reportes
-
-Es el módulo principal del sistema.
-
-Permite a los ciudadanos:
-
-- Crear reportes.
-- Seleccionar la ubicación de la incidencia.
-- Adjuntar fotografías.
-- Registrar una descripción del problema.
-- Consultar reportes enviados.
-
-Asimismo, permite almacenar toda la información relacionada con cada reporte.
-
-### 3. Módulo de Gestión y Seguimiento
-
-Este módulo está destinado a las dependencias gubernamentales responsables.
-
-Sus funciones son:
-
-- Revisar reportes asignados.
-- Consultar la información de cada incidencia.
-- Actualizar el estado de los reportes.
-- Informar avances en la atención de los problemas reportados.
-
-Esto permite que los ciudadanos puedan conocer el progreso de sus solicitudes.
-
-## Cómo los usuarios interactúan con la solución
-
-| Ciudadano | Dependencia de Gobierno |
-|-----------|-------------------------|
-| Puede:<br>• Registrarse.<br>• Iniciar sesión.<br>• Crear reportes.<br>• Adjuntar fotografías.<br>• Seleccionar ubicaciones.<br>• Consultar el estado de sus reportes.<br>• Recibir avisos de actualización. | Puede:<br>• Revisar reportes asignados.<br>• Consultar información de los reportes.<br>• Actualizar el estado de las incidencias. |
-
-Los ciudadanos registran los reportes y consultan su seguimiento, mientras que las dependencias reciben los reportes y actualizan su estado. Esta comunicación permite centralizar la información, mejorar el control de las incidencias urbanas y facilitar la colaboración entre la ciudadanía y las autoridades responsables.
-
-## Arquitectura
-
-### Frontend (Interfaz web)
-
-Sus principales funciones son:
-
-- Mostrar el formulario para registrar reportes.
-- Mostrar el mapa para seleccionar la ubicación.
-- Permitir la carga de fotografías.
-- Mostrar el historial y estado de los reportes anteriores.
-
-### Backend (Servidor Web)
-
-Es el encargado de procesar toda la información enviada por los usuarios.
-
-Sus principales funciones son:
-
-- Recibir solicitudes del Frontend.
-- Validar la información ingresada.
-- Gestionar los reportes.
-- Verificar la autenticación de los usuarios.
-- Guardar la información en la base de datos.
-
-### Base de datos
-
-Almacena toda la información del sistema. La información permanece disponible para consultas futuras y seguimiento de reportes.
-
-Entre los datos almacenados se encuentran:
-
-- Usuarios registrados.
-- Reportes enviados.
-- Categorías de incidencias.
-- Dependencias gubernamentales responsables.
 
 ## Organización y priorización de actividades
 
@@ -223,6 +128,20 @@ Para organizar el trabajo se clasificaron las actividades en tres niveles de pri
 
 **Orden de ejecución:** primero se prepara la base del proyecto, porque antes de programar se necesitan requerimientos claros, los contactos de las dependencias y el diseño de las pantallas. Después se programan las funciones principales siguiendo el recorrido del ciudadano. Luego se desarrollan las funciones que dependen de que ya existan reportes guardados (actividades 9 y 10). Al final se realizan las pruebas, el pulido visual y la documentación final. Las fechas son estimadas y se ajustarán si hay cambios en el calendario del curso.
 
+## Descripción general de la solución
+
+La solución propuesta consiste en el desarrollo de una página web para el reporte de problemas urbanos, diseñada para facilitar la comunicación entre los ciudadanos y las dependencias gubernamentales encargadas del mantenimiento y atención de la infraestructura pública.
+
+La plataforma permitirá a los ciudadanos reportar incidencias de manera sencilla a través de Internet, proporcionando información relevante como la ubicación del problema, fotografías y una descripción detallada. Además, permitirá consultar el estado de los reportes realizados para dar seguimiento a su atención.
+
+## Problema que resuelve
+
+Actualmente, muchos problemas urbanos como baches, alumbramiento público dañado, cortes de agua o luz no son reportados oportunamente o no existe un mecanismo eficiente para que los ciudadanos conozcan el seguimiento de sus solicitudes.
+
+La página web busca resolver esta situación proporcionando un medio digital centralizado donde los ciudadanos puedan registrar incidencias y las autoridades puedan administrar y actualizar la información relacionada con su atención.
+
+De esta manera, se promueve una comunicación más eficiente entre la ciudadanía y las instituciones responsables, mejorando el control y seguimiento de los reportes.
+
 ## Distribución de responsabilidades
 
 Las actividades se repartieron entre los tres integrantes buscando que cada uno tenga una parte técnica y una parte de organización, pruebas o documentación, de manera que todos participen activamente.
@@ -230,7 +149,20 @@ Las actividades se repartieron entre los tres integrantes buscando que cada uno 
 | Integrante | Actividades | Qué deberá realizar |
 |------------|-------------|---------------------|
 | Narváez Jiménez Franklin | 1, 2, 3, 5, 8, 9, 10 | **Parte técnica:** diseñar la base de datos; programar el registro y el inicio de sesión con contraseñas cifradas; programar el envío del reporte por correo electrónico y el registro de notificaciones; programar el filtro de reportes duplicados.<br>**Organización:** coordinar la revisión de requerimientos; investigar los correos públicos de las dependencias; programar "Mis reportes". |
-| Medina Molina Isabella | 4, 6, 7, 11, 12, 13 | **Parte técnica:** diseñar las pantallas de la página; programar el mapa con pin arrastrable y ubicación actual; programar la carga de fotografía y el formulario con las categorías; cuidar el tamaño de letra, el contraste y el tamaño de los botones.<br>**Organización:** el cambio de estatus y el rol de administrador; realizar las pruebas; integrar la documentación final del proyecto. |
+| Medina Molina Isabella | 4, 6, 7, 11, 12, 13 | **Parte técnica:** diseñar las pantallas de la página; programar el mapa con pin arrastrable y ubicación actual; programar la carga de fotografía y el formulario con las categorías; cuidar el tamaño de letra, el contraste y el tamaño de los botones.<br>**Organización:** el cambio de estatus y el rol de administrador; realizar las pruebas; integrar la documentación final del proyecto. 
+
+## Tecnologías Utilizadas, Ciclo de Vida y Metodología
+
+- **Frontend:** HTML5 semántico, CSS3 adaptable (`@media`) para uso cómodo desde celulares y computadoras, y JavaScript (ES6+) para la captura de reportes, la previsualización de fotografías y la validación de formularios.
+- **Geolocalización y mapas:** API de Geolocalización del navegador y Leaflet con OpenStreetMap, para marcar la ubicación exacta del daño y visualizar los reportes en un mapa de la ciudad.
+- **Backend:** Node.js con Express (unificando JavaScript entre cliente y servidor), con una API REST para el registro de ciudadanos, el envío de reportes, la consulta de su estado y la gestión por parte de las autoridades.
+- **Base de Datos:** MySQL con llaves foráneas (usuarios, reportes, categorías de daño, dependencias y evidencias) y consultas parametrizadas para prevenir inyección SQL.
+- **Almacenamiento de evidencias:** Carga de imágenes con Multer, validando tipo y tamaño de archivo, y guardado de las fotografías en el servidor con su referencia en la base de datos.
+- **Seguridad:** Autenticación con JSON Web Tokens (JWT), contraseñas cifradas con bcrypt, control de acceso por roles (ciudadano y autoridad) y variables de entorno para credenciales.
+- **Notificaciones:** Envío de correos de confirmación y de cambio de estado del reporte (Recibido, En revisión, En atención, Resuelto) mediante Nodemailer.
+- **Control de Versiones:** Git y GitHub.
+- **Ciclo de Vida del Software:** Aplicado de forma estructurada en cinco fases: Análisis de requerimientos (Act. 11), Diseño y planificación (Act. 12), Implementación modular (registro de usuarios, levantamiento de reportes, evidencias y mapa, y panel de autoridades), Pruebas locales y Documentación final (Act. 14).
+- **Metodología de Trabajo:** Enfoque **iterativo e incremental** apoyado en entregas parciales por módulo, reuniones de sincronización de 15 minutos dos veces por semana y gestión de ramas en GitHub (`main`, `feature/integrante1`, `feature/integrante2`) integradas mediante **Pull Requests**.
 
 
 
