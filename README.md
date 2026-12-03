@@ -232,7 +232,7 @@ Las actividades se repartieron entre los tres integrantes buscando que cada uno 
 | Narváez Jiménez Franklin | 1, 2, 3, 5, 8, 9, 10 | **Parte técnica:** diseñar la base de datos; programar el registro y el inicio de sesión con contraseñas cifradas; programar el envío del reporte por correo electrónico y el registro de notificaciones; programar el filtro de reportes duplicados.<br>**Organización:** coordinar la revisión de requerimientos; investigar los correos públicos de las dependencias; programar "Mis reportes". |
 | Medina Molina Isabella | 4, 6, 7, 11, 12, 13 | **Parte técnica:** diseñar las pantallas de la página; programar el mapa con pin arrastrable y ubicación actual; programar la carga de fotografía y el formulario con las categorías; cuidar el tamaño de letra, el contraste y el tamaño de los botones.<br>**Organización:** el cambio de estatus y el rol de administrador; realizar las pruebas; integrar la documentación final del proyecto. |
 
-**Responsabilidades compartidas:** los tres integrantes revisan la ortografía y la redacción del documento final y participan en la presentación del proyecto.
+
 
 ## Conclusión
 
